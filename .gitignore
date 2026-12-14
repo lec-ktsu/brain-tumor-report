@@ -1,0 +1,10 @@
+# 秘密情報
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# 図と数値の出力 (公開しない)
+report_src/figs/
