@@ -28,6 +28,7 @@ src/
 └── eval/                          # Dice・HD95、後処理のしきい値、重複症例の検出、計算コスト、通しの評価、CWD の発散の診断
 scripts/                           # 実行の手順 (番号順)
 report_src/<章>/make_results.py    # 結果のファイルから、記事の数値と図を作る
+report_src/04_seg_distillation/teacher_error.py  # 蒸留した生徒が教師の誤りを受け継いだかの分析 (症例ごとの Dice)
 ```
 
 データと結果はリポジトリの外 (`D:\data`) に置く前提で、パスはコードに直接書いています。別の場所に置く場合は書き換えてください。
