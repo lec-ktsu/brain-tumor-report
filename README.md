@@ -7,7 +7,19 @@
 
 数値と判定はすべてマスクからの計測で決め、言語モデルは文章にするだけにしています。生成した文は規則で計測値と照合します。
 
-手法の解説と結果は Qiita の連載にまとめています (公開後にリンクを追加します)。
+手法の解説と結果は Qiita の連載にまとめています。
+
+1. [全体像と結果のまとめ](https://qiita.com/marecho/items/64e95c9d1c52a13ef5f6)
+2. [BraTS と MSD Task01：データ、評価指標、重複症例の発見](https://qiita.com/marecho/items/b087cc517da736ac9a75)
+3. [教師モデル nnU-Net の学習と評価](https://qiita.com/marecho/items/9cfb23ed927e4343fc5b)
+4. [BraTS の優勝手法を調べて、効いた工夫を試す](https://qiita.com/marecho/items/4863bc4aba08cdf3423d)
+    - [番外編：GAN で合成腫瘍を作る (GliGAN)](https://qiita.com/marecho/items/d69e8aa59dd0882d6c5a)
+    - [番外編 2：セグメンテーションのネットワークで画像を生成する (Swin UNETR と GliGAN)](https://qiita.com/marecho/items/10c7e4fc1904a540d453)
+5. [3D セグメンテーションの知識蒸留：KD・CWD・FitNets の比較](https://qiita.com/marecho/items/2d5cb3a8c8a4b12547fa)
+6. [CWD はなぜ発散したか：正規化の前の重みが育ち、fp16 があふれる](https://qiita.com/marecho/items/acf6ea0ae3b30058b78d)
+7. [予測マスクから構造化所見へ：体積、脳葉、正中偏位](https://qiita.com/marecho/items/84e788201c9f14089d84)
+8. [所見文を書く小さな LLM を DeepSeek から蒸留する](https://qiita.com/marecho/items/1de0c148890550d1e60f)
+9. [画像から所見文までの通しの評価と、このシステムの限界](https://qiita.com/marecho/items/ccd50183eb4a40269563)
 
 > **注意**: このコードは研究・学習のためのもので、診断に使うことはできません。所見文は AI が生成したもので、誤りや欠落を含みえます。
 
